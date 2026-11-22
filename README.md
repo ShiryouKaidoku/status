@@ -12,6 +12,7 @@ ShiryouKaidoku の稼働状況・障害履歴・メンテナンス予定を掲�
 | URL | `https://<アカウント名>.github.io/<リポジトリ名>/` |
 | 中身 | `index.html` 1枚＋ JSON 3個（`status.json` / `incidents.json` / `maintenance.json`）。ビルド不要 |
 | 更新方法 | JSON を書き換えて `main` へ push するだけ。1〜2分でページに反映 |
+| 更新の工程 | **AI へ更新を頼んだときは、AI がローカルで画面を出して見せ、利用者の「デプロイしていい」があって初めて push する**（push ＝即公開） |
 
 ## 各ファイル
 
