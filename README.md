@@ -19,7 +19,7 @@ ShiryouKaidoku の稼働状況・障害履歴・メンテナンス予定を掲�
 - `index.html` — ページ本体。中の JavaScript が同じ場所の JSON を読んで表示を組み立てる（JSON駆動）
 - `status.json` — 今の状態。`overall`（全体）と `components`（サービスごと）の状態
 - `incidents.json` — 障害履歴。新しいもの順に並べる
-- `maintenance.json` — 予定メンテナンス
+- `maintenance.json` — 予定メンテナンス。開始前は「予定」、開始〜終了のあいだは「メンテナンス中」と表示される。終了時刻を過ぎたものは画面に出ない
 
 ## 状態の値（status.json の `status` / `overall`）
 

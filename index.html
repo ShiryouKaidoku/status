@@ -247,18 +247,29 @@ const renderComponents = (list) => {
 
 const renderMaintenance = (list) => {
     const el = document.getElementById("maintenance");
-    if (!Array.isArray(list) || list.length === 0) {
+    const now = Date.now();
+    const visible = (Array.isArray(list) ? list : []).filter((m) => {
+        const end = new Date(m.ends_at).getTime();
+        return Number.isNaN(end) || end > now;
+    });
+    if (visible.length === 0) {
         el.innerHTML = '<li><span class="empty">予定されているメンテナンスはありません。</span></li>';
         return;
     }
-    el.innerHTML = list.map((m) =>
-        '<li><div class="event-head">' +
-        '<span class="pill pill--maint">予定</span>' +
-        '<span class="event-title">' + esc(m.title) + "</span></div>" +
-        '<div class="event-meta">' + esc(fmt(m.starts_at)) + " 〜 " + esc(fmt(m.ends_at)) + "</div>" +
-        (m.description ? '<p class="event-desc">' + esc(m.description) + "</p>" : "") +
-        "</li>"
-    ).join("");
+    el.innerHTML = visible.map((m) => {
+        const start = new Date(m.starts_at).getTime();
+        const end = new Date(m.ends_at).getTime();
+        const inProgress = !Number.isNaN(start) && !Number.isNaN(end) && start <= now && now < end;
+        const badge = inProgress
+            ? '<span class="pill pill--maint">メンテナンス中</span>'
+            : '<span class="pill pill--maint">予定</span>';
+        return '<li><div class="event-head">' +
+            badge +
+            '<span class="event-title">' + esc(m.title) + "</span></div>" +
+            '<div class="event-meta">' + esc(fmt(m.starts_at)) + " 〜 " + esc(fmt(m.ends_at)) + "</div>" +
+            (m.description ? '<p class="event-desc">' + esc(m.description) + "</p>" : "") +
+            "</li>";
+    }).join("");
 };
 
 const renderIncidents = (list) => {
