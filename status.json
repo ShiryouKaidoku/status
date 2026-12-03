@@ -1,12 +1,12 @@
 {
-    "updated_at": "2026-12-03T18:07:00+09:00",
-    "overall": "maintenance",
+    "updated_at": "2026-12-03T19:32:00+09:00",
+    "overall": "operational",
     "components": [
-        { "name": "アプリ本体（画面・API）", "status": "maintenance" },
-        { "name": "データベース", "status": "maintenance" },
-        { "name": "AIチャット", "status": "maintenance" },
-        { "name": "ファイル・画像の保存", "status": "maintenance" },
-        { "name": "外部連携（Google Drive・Gmail・カレンダー）", "status": "maintenance" }
+        { "name": "アプリ本体（画面・API）", "status": "operational" },
+        { "name": "データベース", "status": "operational" },
+        { "name": "AIチャット", "status": "operational" },
+        { "name": "ファイル・画像の保存", "status": "operational" },
+        { "name": "外部連携（Google Drive・Gmail・カレンダー）", "status": "operational" }
     ],
-    "note": "データベースメンテナンスは19:30まで延長となりました。この時間帯はサービスをご利用いただけません。"
+    "note": "データベースメンテナンスは終了しました。サービスは通常どおりご利用いただけます。"
 }
