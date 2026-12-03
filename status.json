@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-03T13:50:00+09:00",
+    "updated_at": "2026-12-03T18:07:00+09:00",
     "overall": "maintenance",
     "components": [
         { "name": "アプリ本体（画面・API）", "status": "maintenance" },
@@ -8,5 +8,5 @@
         { "name": "ファイル・画像の保存", "status": "maintenance" },
         { "name": "外部連携（Google Drive・Gmail・カレンダー）", "status": "maintenance" }
     ],
-    "note": "14:00から18:00までの予定でデータベースメンテナンスを行います。この時間帯はサービスをご利用いただけません。"
+    "note": "データベースメンテナンスは19:30まで延長となりました。この時間帯はサービスをご利用いただけません。"
 }
